@@ -2,12 +2,17 @@
 <rss version="2.0">
 <channel>
 <title>URL Indexing Tool — Hub Feed</title>
-<link>https://ssbstudent311.github.io/url-indexing-tool/hub/</link>
+<link>https://3plusallc.github.io/url-indexing-tool/hub/</link>
 <description>Hub pages for submitted backlinks</description>
 <item>
 <title>URL Indexing Tool — Google Indexer (Normal / Instant / Guaranteed)</title>
 <link>https://ssbstudent311.github.io/url-indexing-tool/hub/ssbstudent311-github-io-url-indexing-tool.html</link>
 <description>URL Indexing Tool — Google Indexer (Normal / Instant / Guaranteed). Submit any URL or backlink and send strong discovery signals to Googlebot.</description>
+</item>
+<item>
+<title>Chester, Leeds, Liverpool, Sheffield &amp; Blackburn Cleaning Guides</title>
+<link>https://3plusallc.github.io/url-indexing-tool/hub/chester-cleaning-guides.html</link>
+<description>Practical cleaning guides for Chester, Leeds, Liverpool, Sheffield and Blackburn</description>
 </item>
 </channel>
 </rss>
