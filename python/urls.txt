@@ -1,0 +1,18 @@
+# URLs the Python indexer submits on every scheduled run.
+# One URL per line. Lines starting with # are ignored.
+# To add a link, edit this file in the repo (web UI is fine) - the next
+# scheduled run picks it up. A URL submitted in the last 24h is skipped.
+
+# The tool itself + its hub page (8 backlink links live on the hub page)
+https://3plusallc.github.io/url-indexing-tool/
+https://3plusallc.github.io/url-indexing-tool/hub/chester-cleaning-guides.html
+
+# Chester / Leeds / Liverpool / Sheffield / Blackburn backlink pages
+https://ssbstudent311.github.io/steamclean-chester/page-01-chester-carpet-cleaning.html
+https://chester-end-of-tenancy-cleaning.vercel.app/
+https://leeds-oven-cleaning.neocities.org/
+https://liverpool-carpet-cleaning.blogspot.com/2026/11/carpet-cleaning-in-liverpool-practical.html
+https://sheffieldcarpetcleaning.wordpress.com/carpet-cleaning-in-sheffield-a-practical-guide-for-homeowners/
+https://leeds-carpet-cleaning.blogspot.com/2026/11/carpet-cleaning-in-leeds-practical.html
+https://leeds-deep-cleaning.onrender.com/
+https://blackburn-carpet-cleaning-guide.gitbook.io/blackburn-carpet-cleaning-guide-docs/carpet-cleaning-in-blackburn-a-practical-guide-for-homeowners
