@@ -1,0 +1,43 @@
+name: Python Indexer
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: 'Extra URLs to submit (one per line, optional)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r python/requirements.txt
+
+      - name: Run indexer
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          BING_API_KEY: ${{ secrets.BING_API_KEY }}
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          EXTRA_URLS: ${{ inputs.urls }}
+        run: python python/indexer.py
+
+      - name: Commit results
+        run: |
+          git config user.name "url-indexing-bot"
+          git config user.email "bot@3plusallc.github.io"
+          git add python/results.json python/results.csv
+          git diff --cached --quiet || git commit -m "Indexer run results $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push
