@@ -4,7 +4,7 @@
 What it does:
   Reads python/urls.txt (plus EXTRA_URLS from a manual run), checks each page
   is live and indexable, then fires the same discovery signals as the web tool,
-  server-side: WebSub, Twingly, Ping-o-matic, Archive.org Save Page Now,
+  server-side: WebSub, Ping-o-matic, Archive.org Save Page Now,
   Mass Ping (18 endpoints) and, when secrets are configured, IndexNow,
   Bing SubmitUrlBatch and the Google Indexing API.
 
@@ -155,12 +155,19 @@ def page_check(url):
         xrobots = r.headers.get("X-Robots-Tag", "")
         if "noindex" in xrobots.lower():
             return False, "X-Robots-Tag noindex found"
+        # robots.txt is fetched with a browser UA: some hosts (Cloudflare)
+        # block the default Python-urllib UA with 403, which RobotFileParser
+        # would misread as "disallow all". An unreadable robots.txt never
+        # blocks; only a real fetched Disallow rule does.
         try:
-            rp = RobotFileParser()
-            rp.set_url(f"https://{host}/robots.txt")
-            rp.read()
-            if not rp.can_fetch("*", url):
-                return False, "robots.txt disallows this URL"
+            rr = requests.get(f"https://{host}/robots.txt",
+                              headers={"User-Agent": UA},
+                              timeout=SIGNAL_TIMEOUT)
+            if rr.status_code == 200 and rr.text.strip():
+                rp = RobotFileParser()
+                rp.parse(rr.text.splitlines())
+                if not rp.can_fetch("*", url):
+                    return False, "robots.txt disallows this URL"
         except Exception:
             pass  # robots.txt unreadable: do not block on it
         return True, f"Live HTTP {r.status_code}, indexable, robots allows"
@@ -203,19 +210,6 @@ def sig_websub(url):
         r = requests.post(
             "https://pubsubhubbub.appspot.com/",
             data={"hub.mode": "publish", "hub.url": url},
-            timeout=SIGNAL_TIMEOUT)
-        return ("sent", f"HTTP {r.status_code}") if r.status_code < 300 \
-            else ("failed", f"HTTP {r.status_code}")
-    except requests.RequestException as e:
-        return "failed", type(e).__name__
-
-
-def sig_twingly(url):
-    try:
-        r = requests.post(
-            "https://ping.twingly.com/ping",
-            data=ping_xml(url),
-            headers={"Content-Type": "text/xml"},
             timeout=SIGNAL_TIMEOUT)
         return ("sent", f"HTTP {r.status_code}") if r.status_code < 300 \
             else ("failed", f"HTTP {r.status_code}")
@@ -366,7 +360,6 @@ def process_url(url, state):
     with ThreadPoolExecutor(max_workers=6) as pool:
         jobs = {
             pool.submit(sig_websub, url): "websub",
-            pool.submit(sig_twingly, url): "twingly",
             pool.submit(sig_pingomatic, url): "pingomatic",
             pool.submit(sig_archive, url): "archive.org",
             pool.submit(sig_indexnow, url): "indexnow",
@@ -400,7 +393,7 @@ def process_url(url, state):
 
 def write_csv(records):
     fields = ["url", "host", "last_submitted_at", "status", "filter",
-              "wayback_snapshot", "websub", "twingly", "pingomatic",
+              "wayback_snapshot", "websub", "pingomatic",
               "archive.org", "mass_ping", "indexnow", "bing_submit",
               "google_indexing_api"]
     with open(CSV_FILE, "w", newline="", encoding="utf-8") as f:
@@ -413,7 +406,7 @@ def write_csv(records):
                    "status": rec.get("status", ""),
                    "filter": rec.get("filter", ""),
                    "wayback_snapshot": rec.get("wayback_snapshot", "")}
-            for name in ("websub", "twingly", "pingomatic", "archive.org",
+            for name in ("websub", "pingomatic", "archive.org",
                          "indexnow", "bing_submit", "google_indexing_api"):
                 s = sig.get(name, {})
                 row[name] = f"{s.get('state', '')} ({s.get('detail', '')})"
