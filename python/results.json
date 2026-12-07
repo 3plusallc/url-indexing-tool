@@ -466,10 +466,10 @@
   "https://sheffieldcarpetcleaning.wordpress.com/carpet-cleaning-in-sheffield-a-practical-guide-for-homeowners/": {
     "url": "https://sheffieldcarpetcleaning.wordpress.com/carpet-cleaning-in-sheffield-a-practical-guide-for-homeowners/",
     "host": "sheffieldcarpetcleaning.wordpress.com",
-    "last_submitted_at": "2026-12-05T20:14:06Z",
+    "last_submitted_at": "2026-12-07T07:22:53Z",
     "status": "submitted",
     "filter": "Live HTTP 200, indexable, robots allows",
-    "wayback_snapshot": "20261203064839",
+    "wayback_snapshot": "20261205201346",
     "signals": {
       "bing_submit": {
         "state": "skipped",
@@ -503,29 +503,29 @@
             "state": "failed",
             "detail": "HTTP 403"
           },
-          "SpyOnWeb": {
-            "state": "failed",
-            "detail": "ConnectionError"
-          },
-          "Whois.com": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "Bing Search": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
           "DuckDuckGo": {
             "state": "sent",
             "detail": "HTTP 202"
           },
           "BuiltWith": {
             "state": "sent",
+            "detail": "HTTP 202"
+          },
+          "Bing Search": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "Whois.com": {
+            "state": "sent",
             "detail": "HTTP 200"
           },
           "SimilarWeb": {
             "state": "failed",
             "detail": "HTTP 403"
+          },
+          "SpyOnWeb": {
+            "state": "failed",
+            "detail": "ConnectionError"
           },
           "URLVoid": {
             "state": "sent",
@@ -535,15 +535,23 @@
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "SimilarSiteSearch": {
-            "state": "failed",
-            "detail": "HTTP 403"
+          "Google Transparency Report": {
+            "state": "sent",
+            "detail": "HTTP 200"
           },
           "SSL Labs": {
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "Google Transparency Report": {
+          "SimilarSiteSearch": {
+            "state": "failed",
+            "detail": "HTTP 403"
+          },
+          "SiteChecker": {
+            "state": "failed",
+            "detail": "HTTP 404"
+          },
+          "SecurityHeaders": {
             "state": "sent",
             "detail": "HTTP 200"
           },
@@ -551,15 +559,7 @@
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "SiteChecker": {
-            "state": "failed",
-            "detail": "HTTP 404"
-          },
           "Yandex Search": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "SecurityHeaders": {
             "state": "sent",
             "detail": "HTTP 200"
           },
@@ -578,123 +578,23 @@
   "https://leeds-carpet-cleaning.blogspot.com/2026/11/carpet-cleaning-in-leeds-practical.html": {
     "url": "https://leeds-carpet-cleaning.blogspot.com/2026/11/carpet-cleaning-in-leeds-practical.html",
     "host": "leeds-carpet-cleaning.blogspot.com",
-    "last_submitted_at": "2026-12-05T20:14:39Z",
-    "status": "submitted",
-    "filter": "Live HTTP 200, indexable, robots allows",
-    "wayback_snapshot": "20261203064903",
-    "signals": {
-      "bing_submit": {
-        "state": "skipped",
-        "detail": "no Bing API key in Secrets"
-      },
-      "google_indexing_api": {
-        "state": "skipped",
-        "detail": "no service-account key in Secrets"
-      },
-      "indexnow": {
-        "state": "skipped",
-        "detail": "no IndexNow key in Secrets"
-      },
-      "pingomatic": {
-        "state": "sent",
-        "detail": "HTTP 200"
-      },
-      "websub": {
-        "state": "sent",
-        "detail": "HTTP 204"
-      },
-      "archive.org": {
-        "state": "failed",
-        "detail": "ConnectTimeout"
-      },
-      "mass_ping": {
-        "state": "sent",
-        "detail": "13/18 endpoints",
-        "endpoints": {
-          "Hypestat": {
-            "state": "failed",
-            "detail": "HTTP 403"
-          },
-          "SpyOnWeb": {
-            "state": "failed",
-            "detail": "ConnectionError"
-          },
-          "Bing Search": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "Whois.com": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "SimilarWeb": {
-            "state": "failed",
-            "detail": "HTTP 403"
-          },
-          "DuckDuckGo": {
-            "state": "sent",
-            "detail": "HTTP 202"
-          },
-          "BuiltWith": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "URLVoid": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "DomainTools Whois": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "SSL Labs": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "archive.is": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "Google Transparency Report": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "SimilarSiteSearch": {
-            "state": "failed",
-            "detail": "HTTP 403"
-          },
-          "SiteChecker": {
-            "state": "failed",
-            "detail": "HTTP 404"
-          },
-          "Yandex Search": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "Wappalyzer": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "SecurityHeaders": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "Netcraft Site Report": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          }
-        }
-      }
-    }
+    "last_submitted_at": "2026-12-07T07:22:53Z",
+    "status": "rejected",
+    "filter": "HTTP 429",
+    "signals": {}
   },
   "https://leeds-deep-cleaning.onrender.com/": {
     "url": "https://leeds-deep-cleaning.onrender.com/",
     "host": "leeds-deep-cleaning.onrender.com",
-    "last_submitted_at": "2026-12-05T20:15:13Z",
+    "last_submitted_at": "2026-12-07T07:23:25Z",
     "status": "submitted",
     "filter": "Live HTTP 200, indexable, robots allows",
     "wayback_snapshot": "20261126075521",
     "signals": {
+      "bing_submit": {
+        "state": "skipped",
+        "detail": "no Bing API key in Secrets"
+      },
       "indexnow": {
         "state": "skipped",
         "detail": "no IndexNow key in Secrets"
@@ -702,10 +602,6 @@
       "google_indexing_api": {
         "state": "skipped",
         "detail": "no service-account key in Secrets"
-      },
-      "bing_submit": {
-        "state": "skipped",
-        "detail": "no Bing API key in Secrets"
       },
       "pingomatic": {
         "state": "sent",
@@ -716,8 +612,8 @@
         "detail": "HTTP 204"
       },
       "archive.org": {
-        "state": "failed",
-        "detail": "ConnectTimeout"
+        "state": "sent",
+        "detail": "HTTP 200 (snapshot requested)"
       },
       "mass_ping": {
         "state": "sent",
@@ -727,6 +623,10 @@
             "state": "failed",
             "detail": "HTTP 403"
           },
+          "DuckDuckGo": {
+            "state": "sent",
+            "detail": "HTTP 202"
+          },
           "SpyOnWeb": {
             "state": "failed",
             "detail": "ConnectionError"
@@ -735,17 +635,9 @@
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "Bing Search": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "DuckDuckGo": {
-            "state": "sent",
-            "detail": "HTTP 202"
-          },
           "BuiltWith": {
             "state": "sent",
-            "detail": "HTTP 200"
+            "detail": "HTTP 202"
           },
           "SimilarWeb": {
             "state": "failed",
@@ -755,11 +647,11 @@
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "DomainTools Whois": {
+          "Bing Search": {
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "Google Transparency Report": {
+          "DomainTools Whois": {
             "state": "sent",
             "detail": "HTTP 200"
           },
@@ -767,13 +659,17 @@
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "archive.is": {
+          "Google Transparency Report": {
             "state": "sent",
             "detail": "HTTP 200"
           },
           "SimilarSiteSearch": {
             "state": "failed",
             "detail": "HTTP 403"
+          },
+          "archive.is": {
+            "state": "sent",
+            "detail": "HTTP 200"
           },
           "SecurityHeaders": {
             "state": "sent",
@@ -802,18 +698,18 @@
   "https://blackburn-carpet-cleaning-guide.gitbook.io/blackburn-carpet-cleaning-guide-docs/carpet-cleaning-in-blackburn-a-practical-guide-for-homeowners": {
     "url": "https://blackburn-carpet-cleaning-guide.gitbook.io/blackburn-carpet-cleaning-guide-docs/carpet-cleaning-in-blackburn-a-practical-guide-for-homeowners",
     "host": "blackburn-carpet-cleaning-guide.gitbook.io",
-    "last_submitted_at": "2026-12-05T20:15:49Z",
+    "last_submitted_at": "2026-12-07T07:23:49Z",
     "status": "submitted",
     "filter": "Live HTTP 200, indexable, robots allows",
     "wayback_snapshot": "20261203064950",
     "signals": {
-      "google_indexing_api": {
-        "state": "skipped",
-        "detail": "no service-account key in Secrets"
-      },
       "indexnow": {
         "state": "skipped",
         "detail": "no IndexNow key in Secrets"
+      },
+      "google_indexing_api": {
+        "state": "skipped",
+        "detail": "no service-account key in Secrets"
       },
       "bing_submit": {
         "state": "skipped",
@@ -828,8 +724,8 @@
         "detail": "HTTP 204"
       },
       "archive.org": {
-        "state": "failed",
-        "detail": "ConnectTimeout"
+        "state": "sent",
+        "detail": "HTTP 200 (snapshot requested)"
       },
       "mass_ping": {
         "state": "sent",
@@ -843,7 +739,19 @@
             "state": "failed",
             "detail": "ConnectionError"
           },
+          "DuckDuckGo": {
+            "state": "sent",
+            "detail": "HTTP 202"
+          },
           "Whois.com": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "BuiltWith": {
+            "state": "sent",
+            "detail": "HTTP 202"
+          },
+          "URLVoid": {
             "state": "sent",
             "detail": "HTTP 200"
           },
@@ -851,27 +759,11 @@
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "DuckDuckGo": {
-            "state": "sent",
-            "detail": "HTTP 202"
-          },
           "SimilarWeb": {
             "state": "failed",
             "detail": "HTTP 403"
           },
-          "BuiltWith": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "URLVoid": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
           "DomainTools Whois": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "SSL Labs": {
             "state": "sent",
             "detail": "HTTP 200"
           },
@@ -879,17 +771,25 @@
             "state": "sent",
             "detail": "HTTP 200"
           },
+          "SSL Labs": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "SimilarSiteSearch": {
+            "state": "failed",
+            "detail": "HTTP 403"
+          },
           "archive.is": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "Netcraft Site Report": {
             "state": "sent",
             "detail": "HTTP 200"
           },
           "SiteChecker": {
             "state": "failed",
             "detail": "HTTP 404"
-          },
-          "SimilarSiteSearch": {
-            "state": "failed",
-            "detail": "HTTP 403"
           },
           "Yandex Search": {
             "state": "sent",
@@ -900,10 +800,6 @@
             "detail": "HTTP 200"
           },
           "SecurityHeaders": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "Netcraft Site Report": {
             "state": "sent",
             "detail": "HTTP 200"
           }
