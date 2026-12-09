@@ -2,38 +2,38 @@
   "https://3plusallc.github.io/url-indexing-tool/": {
     "url": "https://3plusallc.github.io/url-indexing-tool/",
     "host": "3plusallc.github.io",
-    "last_submitted_at": "2026-12-08T01:41:41Z",
+    "last_submitted_at": "2026-12-09T03:36:01Z",
     "status": "submitted",
     "filter": "Live HTTP 200, indexable, robots allows",
     "wayback_snapshot": "20261130193454",
     "signals": {
-      "indexnow": {
+      "bing_submit": {
         "state": "skipped",
-        "detail": "no IndexNow key in Secrets"
+        "detail": "no Bing API key in Secrets"
       },
       "google_indexing_api": {
         "state": "skipped",
         "detail": "no service-account key in Secrets"
       },
-      "bing_submit": {
+      "indexnow": {
         "state": "skipped",
-        "detail": "no Bing API key in Secrets"
-      },
-      "websub": {
-        "state": "sent",
-        "detail": "HTTP 204"
+        "detail": "no IndexNow key in Secrets"
       },
       "pingomatic": {
         "state": "sent",
         "detail": "HTTP 200"
       },
-      "archive.org": {
+      "websub": {
         "state": "sent",
-        "detail": "HTTP 200 (snapshot requested)"
+        "detail": "HTTP 204"
+      },
+      "archive.org": {
+        "state": "failed",
+        "detail": "ReadTimeout"
       },
       "mass_ping": {
         "state": "sent",
-        "detail": "13/18 endpoints",
+        "detail": "14/18 endpoints",
         "endpoints": {
           "Hypestat": {
             "state": "failed",
@@ -47,27 +47,31 @@
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "Whois.com": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "BuiltWith": {
-            "state": "sent",
-            "detail": "HTTP 202"
-          },
           "SpyOnWeb": {
             "state": "failed",
             "detail": "ConnectionError"
           },
           "SimilarWeb": {
-            "state": "failed",
-            "detail": "HTTP 403"
+            "state": "sent",
+            "detail": "HTTP 202"
+          },
+          "BuiltWith": {
+            "state": "sent",
+            "detail": "HTTP 202"
+          },
+          "DomainTools Whois": {
+            "state": "sent",
+            "detail": "HTTP 200"
           },
           "URLVoid": {
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "DomainTools Whois": {
+          "SSL Labs": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "Whois.com": {
             "state": "sent",
             "detail": "HTTP 200"
           },
@@ -75,11 +79,11 @@
             "state": "failed",
             "detail": "HTTP 403"
           },
-          "SSL Labs": {
+          "Google Transparency Report": {
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "Google Transparency Report": {
+          "archive.is": {
             "state": "sent",
             "detail": "HTTP 200"
           },
@@ -87,19 +91,15 @@
             "state": "failed",
             "detail": "HTTP 404"
           },
-          "archive.is": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "Yandex Search": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
           "Wappalyzer": {
             "state": "sent",
             "detail": "HTTP 200"
           },
           "SecurityHeaders": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "Yandex Search": {
             "state": "sent",
             "detail": "HTTP 200"
           },
@@ -114,18 +114,18 @@
   "https://3plusallc.github.io/url-indexing-tool/hub/chester-cleaning-guides.html": {
     "url": "https://3plusallc.github.io/url-indexing-tool/hub/chester-cleaning-guides.html",
     "host": "3plusallc.github.io",
-    "last_submitted_at": "2026-12-08T01:42:12Z",
+    "last_submitted_at": "2026-12-09T03:36:28Z",
     "status": "submitted",
     "filter": "Live HTTP 200, indexable, robots allows",
     "wayback_snapshot": "20261201013645",
     "signals": {
-      "indexnow": {
-        "state": "skipped",
-        "detail": "no IndexNow key in Secrets"
-      },
       "bing_submit": {
         "state": "skipped",
         "detail": "no Bing API key in Secrets"
+      },
+      "indexnow": {
+        "state": "skipped",
+        "detail": "no IndexNow key in Secrets"
       },
       "google_indexing_api": {
         "state": "skipped",
@@ -145,12 +145,8 @@
       },
       "mass_ping": {
         "state": "sent",
-        "detail": "13/18 endpoints",
+        "detail": "14/18 endpoints",
         "endpoints": {
-          "DuckDuckGo": {
-            "state": "sent",
-            "detail": "HTTP 202"
-          },
           "Hypestat": {
             "state": "failed",
             "detail": "HTTP 403"
@@ -159,19 +155,15 @@
             "state": "failed",
             "detail": "ConnectionError"
           },
-          "Whois.com": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
           "Bing Search": {
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "SimilarWeb": {
-            "state": "failed",
-            "detail": "HTTP 403"
+          "DuckDuckGo": {
+            "state": "sent",
+            "detail": "HTTP 202"
           },
-          "BuiltWith": {
+          "SimilarWeb": {
             "state": "sent",
             "detail": "HTTP 202"
           },
@@ -179,11 +171,19 @@
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "URLVoid": {
+          "BuiltWith": {
+            "state": "sent",
+            "detail": "HTTP 202"
+          },
+          "DomainTools Whois": {
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "Google Transparency Report": {
+          "Whois.com": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "URLVoid": {
             "state": "sent",
             "detail": "HTTP 200"
           },
@@ -191,11 +191,7 @@
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "DomainTools Whois": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "SecurityHeaders": {
+          "Google Transparency Report": {
             "state": "sent",
             "detail": "HTTP 200"
           },
@@ -204,6 +200,10 @@
             "detail": "HTTP 403"
           },
           "archive.is": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "SecurityHeaders": {
             "state": "sent",
             "detail": "HTTP 200"
           },
@@ -234,7 +234,7 @@
   "https://chester-end-of-tenancy-cleaning.vercel.app/": {
     "url": "https://chester-end-of-tenancy-cleaning.vercel.app/",
     "host": "chester-end-of-tenancy-cleaning.vercel.app",
-    "last_submitted_at": "2026-12-08T01:43:02Z",
+    "last_submitted_at": "2026-12-09T03:37:13Z",
     "status": "submitted",
     "filter": "Live HTTP 200, indexable, robots allows",
     "wayback_snapshot": "20261203005910",
@@ -265,7 +265,7 @@
       },
       "mass_ping": {
         "state": "sent",
-        "detail": "13/18 endpoints",
+        "detail": "14/18 endpoints",
         "endpoints": {
           "Hypestat": {
             "state": "failed",
@@ -279,9 +279,9 @@
             "state": "sent",
             "detail": "HTTP 202"
           },
-          "Whois.com": {
+          "SimilarWeb": {
             "state": "sent",
-            "detail": "HTTP 200"
+            "detail": "HTTP 202"
           },
           "Bing Search": {
             "state": "sent",
@@ -291,19 +291,15 @@
             "state": "sent",
             "detail": "HTTP 202"
           },
-          "SimilarWeb": {
-            "state": "failed",
-            "detail": "HTTP 403"
-          },
-          "URLVoid": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
           "DomainTools Whois": {
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "Google Transparency Report": {
+          "Whois.com": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "URLVoid": {
             "state": "sent",
             "detail": "HTTP 200"
           },
@@ -311,27 +307,31 @@
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "archive.is": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
           "SimilarSiteSearch": {
             "state": "failed",
             "detail": "HTTP 403"
           },
-          "SiteChecker": {
-            "state": "failed",
-            "detail": "HTTP 404"
+          "Google Transparency Report": {
+            "state": "sent",
+            "detail": "HTTP 200"
           },
           "SecurityHeaders": {
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "Yandex Search": {
+          "archive.is": {
             "state": "sent",
             "detail": "HTTP 200"
           },
+          "SiteChecker": {
+            "state": "failed",
+            "detail": "HTTP 404"
+          },
           "Wappalyzer": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "Yandex Search": {
             "state": "sent",
             "detail": "HTTP 200"
           },
@@ -346,7 +346,7 @@
   "https://leeds-oven-cleaning.neocities.org/": {
     "url": "https://leeds-oven-cleaning.neocities.org/",
     "host": "leeds-oven-cleaning.neocities.org",
-    "last_submitted_at": "2026-12-08T01:43:28Z",
+    "last_submitted_at": "2026-12-09T03:37:37Z",
     "status": "submitted",
     "filter": "Live HTTP 200, indexable, robots allows",
     "wayback_snapshot": "20261129184411",
@@ -372,46 +372,46 @@
         "detail": "HTTP 204"
       },
       "archive.org": {
-        "state": "failed",
-        "detail": "HTTP 429"
+        "state": "sent",
+        "detail": "HTTP 200 (snapshot requested)"
       },
       "mass_ping": {
         "state": "sent",
-        "detail": "13/18 endpoints",
+        "detail": "14/18 endpoints",
         "endpoints": {
           "Hypestat": {
             "state": "failed",
             "detail": "HTTP 403"
           },
-          "DuckDuckGo": {
-            "state": "sent",
-            "detail": "HTTP 202"
-          },
           "SpyOnWeb": {
             "state": "failed",
             "detail": "ConnectionError"
           },
-          "BuiltWith": {
+          "Bing Search": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "DuckDuckGo": {
             "state": "sent",
             "detail": "HTTP 202"
           },
           "SimilarWeb": {
-            "state": "failed",
-            "detail": "HTTP 403"
+            "state": "sent",
+            "detail": "HTTP 202"
           },
-          "Bing Search": {
+          "DomainTools Whois": {
             "state": "sent",
             "detail": "HTTP 200"
+          },
+          "BuiltWith": {
+            "state": "sent",
+            "detail": "HTTP 202"
           },
           "Whois.com": {
             "state": "sent",
             "detail": "HTTP 200"
           },
           "URLVoid": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "DomainTools Whois": {
             "state": "sent",
             "detail": "HTTP 200"
           },
@@ -439,11 +439,11 @@
             "state": "failed",
             "detail": "HTTP 404"
           },
-          "Yandex Search": {
+          "Wappalyzer": {
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "Wappalyzer": {
+          "Yandex Search": {
             "state": "sent",
             "detail": "HTTP 200"
           },
@@ -458,10 +458,114 @@
   "https://liverpool-carpet-cleaning.blogspot.com/2026/11/carpet-cleaning-in-liverpool-practical.html": {
     "url": "https://liverpool-carpet-cleaning.blogspot.com/2026/11/carpet-cleaning-in-liverpool-practical.html",
     "host": "liverpool-carpet-cleaning.blogspot.com",
-    "last_submitted_at": "2026-12-08T01:43:29Z",
-    "status": "rejected",
-    "filter": "HTTP 429",
-    "signals": {}
+    "last_submitted_at": "2026-12-09T03:37:58Z",
+    "status": "submitted",
+    "filter": "Live HTTP 200, indexable, robots allows",
+    "wayback_snapshot": "20261205201325",
+    "signals": {
+      "bing_submit": {
+        "state": "skipped",
+        "detail": "no Bing API key in Secrets"
+      },
+      "indexnow": {
+        "state": "skipped",
+        "detail": "no IndexNow key in Secrets"
+      },
+      "google_indexing_api": {
+        "state": "skipped",
+        "detail": "no service-account key in Secrets"
+      },
+      "pingomatic": {
+        "state": "sent",
+        "detail": "HTTP 200"
+      },
+      "websub": {
+        "state": "sent",
+        "detail": "HTTP 204"
+      },
+      "archive.org": {
+        "state": "sent",
+        "detail": "HTTP 200 (snapshot requested)"
+      },
+      "mass_ping": {
+        "state": "sent",
+        "detail": "14/18 endpoints",
+        "endpoints": {
+          "Hypestat": {
+            "state": "failed",
+            "detail": "HTTP 403"
+          },
+          "SpyOnWeb": {
+            "state": "failed",
+            "detail": "ConnectionError"
+          },
+          "DuckDuckGo": {
+            "state": "sent",
+            "detail": "HTTP 202"
+          },
+          "Bing Search": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "SimilarWeb": {
+            "state": "sent",
+            "detail": "HTTP 202"
+          },
+          "DomainTools Whois": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "BuiltWith": {
+            "state": "sent",
+            "detail": "HTTP 202"
+          },
+          "Whois.com": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "URLVoid": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "SSL Labs": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "Google Transparency Report": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "SimilarSiteSearch": {
+            "state": "failed",
+            "detail": "HTTP 403"
+          },
+          "archive.is": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "SiteChecker": {
+            "state": "failed",
+            "detail": "HTTP 404"
+          },
+          "SecurityHeaders": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "Wappalyzer": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "Yandex Search": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "Netcraft Site Report": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          }
+        }
+      }
+    }
   },
   "https://sheffieldcarpetcleaning.wordpress.com/carpet-cleaning-in-sheffield-a-practical-guide-for-homeowners/": {
     "url": "https://sheffieldcarpetcleaning.wordpress.com/carpet-cleaning-in-sheffield-a-practical-guide-for-homeowners/",
@@ -914,11 +1018,15 @@
   "https://3plusallc.github.io/steamclean-chester/page-01-chester-carpet-cleaning.html": {
     "url": "https://3plusallc.github.io/steamclean-chester/page-01-chester-carpet-cleaning.html",
     "host": "3plusallc.github.io",
-    "last_submitted_at": "2026-12-08T01:42:36Z",
+    "last_submitted_at": "2026-12-09T03:36:52Z",
     "status": "submitted",
     "filter": "Live HTTP 200, indexable, robots allows",
     "wayback_snapshot": "20261202065911",
     "signals": {
+      "google_indexing_api": {
+        "state": "skipped",
+        "detail": "no service-account key in Secrets"
+      },
       "bing_submit": {
         "state": "skipped",
         "detail": "no Bing API key in Secrets"
@@ -926,10 +1034,6 @@
       "indexnow": {
         "state": "skipped",
         "detail": "no IndexNow key in Secrets"
-      },
-      "google_indexing_api": {
-        "state": "skipped",
-        "detail": "no service-account key in Secrets"
       },
       "pingomatic": {
         "state": "sent",
@@ -940,26 +1044,34 @@
         "detail": "HTTP 204"
       },
       "archive.org": {
-        "state": "failed",
-        "detail": "HTTP 429"
+        "state": "sent",
+        "detail": "HTTP 200 (snapshot requested)"
       },
       "mass_ping": {
         "state": "sent",
-        "detail": "13/18 endpoints",
+        "detail": "14/18 endpoints",
         "endpoints": {
           "Hypestat": {
             "state": "failed",
             "detail": "HTTP 403"
           },
-          "DuckDuckGo": {
-            "state": "sent",
-            "detail": "HTTP 202"
-          },
           "SpyOnWeb": {
             "state": "failed",
             "detail": "ConnectionError"
           },
+          "DuckDuckGo": {
+            "state": "sent",
+            "detail": "HTTP 202"
+          },
           "Bing Search": {
+            "state": "sent",
+            "detail": "HTTP 200"
+          },
+          "SimilarWeb": {
+            "state": "sent",
+            "detail": "HTTP 202"
+          },
+          "Wappalyzer": {
             "state": "sent",
             "detail": "HTTP 200"
           },
@@ -967,15 +1079,7 @@
             "state": "sent",
             "detail": "HTTP 202"
           },
-          "SimilarWeb": {
-            "state": "failed",
-            "detail": "HTTP 403"
-          },
-          "Wappalyzer": {
-            "state": "sent",
-            "detail": "HTTP 200"
-          },
-          "URLVoid": {
+          "Whois.com": {
             "state": "sent",
             "detail": "HTTP 200"
           },
@@ -983,11 +1087,11 @@
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "Whois.com": {
+          "SSL Labs": {
             "state": "sent",
             "detail": "HTTP 200"
           },
-          "SSL Labs": {
+          "URLVoid": {
             "state": "sent",
             "detail": "HTTP 200"
           },
